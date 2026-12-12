@@ -1,0 +1,7 @@
+discord.py[voice]>=2.4.0
+discord-ext-voice-recv>=0.5.0
+google-genai>=1.0.0
+SpeechRecognition>=3.10.4
+edge-tts>=6.1.12
+python-dotenv>=1.0.1
+pytest>=8.3.0
